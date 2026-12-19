@@ -14,12 +14,19 @@
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 
 	<style>
-	.award-image img {
-		width: 100%;
-		height: 300px;
-		object-fit: cover;
-		object-position: center;
-	}
+    .award-image {
+        display: block;
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .award-image img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+        object-position: center;
+    }
 	</style>	
 	</head>
 	<body class="is-preload">
@@ -61,7 +68,7 @@
 							<!-- First Award -->
 								<div class="col-6 col-12-medium">
 									<section>
-										<a href="images/pic_award1.jpg" class="image fit" target="_blank">
+										<a href="images/pic_award1.jpg" class="image fit award-image" target="_blank">
 											<img src="images/pic_award1.jpg" alt="First award" />
 										</a>
 
@@ -82,7 +89,7 @@
 							<!-- Second Award -->
 								<div class="col-6 col-12-medium">
 									<section>
-										<a href="images/pic_award2.jpeg" class="image fit" target="_blank">
+										<a href="images/pic_award2.jpeg" class="image fit award-image" target="_blank">
 											<img src="images/pic_award2.jpeg" alt="Second award" />
 										</a>
 
